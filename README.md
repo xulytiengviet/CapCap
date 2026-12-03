@@ -1,3 +1,5 @@
+[🇻🇳 Tiếng Việt](README_VI.md) · [Cổng tài liệu CapCap](https://xulytiengviet.github.io/CapCap/) (GitHub Pages)
+
 <p align="center">
   <img src="assets/logo.jpg" alt="BoBoMaker Logo" width="600"/>
 </p>
